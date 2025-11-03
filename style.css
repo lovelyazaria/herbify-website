@@ -1,0 +1,349 @@
+/* ---------------- Reset & Font ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background-color: #f5f5dc; /* beige */
+  color: #2c2c2c;
+}
+
+/* ---------------- Navbar ---------------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #4CAF50;
+}
+
+.navbar .logo span {
+  color: #FFB800;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  margin-left: 20px;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #4CAF50;
+}
+
+.navbar nav a.active {
+  color: #FFB800;
+  font-weight: 600;
+}
+
+/* ---------------- Buttons ---------------- */
+.btn-mustard, .btn-beli {
+  display: inline-block;
+  background-color: #FFB800;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-mustard:hover, .btn-beli:hover {
+  background-color: #e0a500;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid #4CAF50;
+  color: #4CAF50;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background-color: #4CAF50;
+  color: #fff;
+}
+
+/* ---------------- Hero Section ---------------- */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 60px 50px;
+  background: #fff8e7;
+  border-radius: 15px;
+  margin: 30px 50px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  color: #4CAF50;
+}
+
+.hero-text h1 span {
+  color: #FFB800;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.hero-img img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ---------------- About Section ---------------- */
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px 50px;
+  margin: 30px 50px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4CAF50;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+  color: #555;
+  text-align: justify;
+}
+
+.about-img {
+  flex: 1;
+}
+
+.about-img img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ---------------- Produk Section ---------------- */
+.produk-section {
+  padding: 60px 50px;
+  background: #fff8e7;
+  margin: 30px 50px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+.produk-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #4CAF50;
+}
+
+.produk-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.produk-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produk-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.produk-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px 8px 0 0;
+  margin-bottom: 10px;
+}
+
+.produk-info {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.produk-info h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.produk-info p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.harga {
+  font-weight: 700;
+  color: #4CAF50;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* ---------------- Kontak & Office Section ---------------- */
+.office {
+  padding: 60px 50px;
+  background: #fff;
+  margin: 30px 50px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+.office h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #4CAF50;
+}
+
+.office-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* ✅ bagian ini diperbarui */
+.office-card {
+  background: #fff8e7;
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* biar peta nggak keluar card */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.office-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.office-card h3 {
+  color: #4CAF50;
+  margin-bottom: 10px;
+}
+
+.office-card p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.office-card iframe {
+  width: 100%;
+  height: 250px;
+  border: none;       /* hilangkan frame */
+  border-radius: 0;   /* ikut bentuk card */
+  margin-top: 10px;
+  flex-grow: 1;
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: transparent;
+  color: #2c2c2c;
+  margin-top: 50px;
+  border-top: 1px solid #ddd; /* garis pemisah */
+}
+
+/* ---------------- Responsiveness ---------------- */
+@media (max-width: 992px) {
+  .hero, .about {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-img img, .about-img img {
+    margin-bottom: 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar nav {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .produk-card, .office-card {
+    width: 90%;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .produk-section, .about, .hero, .office {
+    margin: 20px;
+    padding: 40px 20px;
+  }
+}
